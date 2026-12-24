@@ -1,0 +1,57 @@
+{
+  "test1": {
+    "synthetic_cases": 100,
+    "distinct_query_texts": 60,
+    "seed_count": 1,
+    "exhaustive_top1": 0.97,
+    "cascade_top1": 0.97,
+    "evidence_bm25_top1": 0.97,
+    "llm_only_top1": 0.66,
+    "bm25_all_top1": 0.39,
+    "initial_candidates": 54,
+    "mean_retained": 12.95
+  },
+  "test2": {
+    "distinct_queries": 12,
+    "profiles": [
+      "original",
+      "narrow_margin",
+      "artificial_tie"
+    ],
+    "full_correct": [
+      8,
+      8,
+      8
+    ],
+    "zero_correct": [
+      8,
+      8,
+      4
+    ],
+    "conditional_correct": [
+      8,
+      8,
+      8
+    ],
+    "conditional_agreement_with_full": [
+      12,
+      12,
+      12
+    ],
+    "conditional_activation": [
+      0,
+      10,
+      12
+    ],
+    "full_forward_passes": [
+      132,
+      132,
+      132
+    ],
+    "conditional_forward_passes": [
+      0,
+      110,
+      132
+    ]
+  }
+}
