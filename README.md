@@ -69,6 +69,7 @@ The historical benchmark contains 100 synthetic cases, 60 distinct query texts a
 | BM25 over all candidates               | 39/100         |
 
 - Exhaustive search and CIaaS cascade preserved the same first choice in **100/100 cases**.
+- **Selective Intelligence:** full, zero and conditional inference (E, F, G) preserved the same first choice in **100/100 historical test cases** (project-reported result from the archived V8 evaluation; the public aggregate JSON does not separately tabulate this three-policy agreement).
 - Candidate evaluations reduced from 5,400 to 1,295.
 - **76.02% search-space reduction.**
 - Mean candidate count reduced from 54 to 12.95.
