@@ -189,6 +189,8 @@ Public research documentation and aggregate experimental results are available f
 
 Independent experimental replication of the reported V7/V8 results is invited using public protocols and published results, with measurements on the partner's own infrastructure (e.g., NVIDIA Tesla T4 or Huawei Ascend, including wall-socket energy metering). Where access to non-public experimental components is necessary, validation may proceed through an agreed NDA and controlled clean-room or black-box evaluation, without disclosure of the proprietary mathematical bound or the implementation of conditional inference (Arm G).
 
+Arm G refers to the conditional inference arm of V8 Test 2; the mathematical bound governing inference bypass is part of the protected background intellectual property.
+
 Independent verification of reported performance does not imply full algorithmic reproducibility, transfer of intellectual property, or access to proprietary source code. Any such access requires separate authorization.
 
 No license is granted by this publication.
